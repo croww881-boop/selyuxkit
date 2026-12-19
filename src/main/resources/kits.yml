@@ -1,0 +1,189 @@
+# SelyuxKit - kits.yml
+# These are STARTER kits with simple items. To use your real kit contents
+# (enchanted gear, custom items) stand in-game with the items in your
+# inventory and run:  /kit create <id>   -> it overwrites the items of that kit.
+#
+# Per kit:
+#   display-name  text shown in the menu       color  color code for the name
+#   icon          Material shown in the menu   slot   menu slot (0-based)
+#   cooldown      seconds                      require-permission  true/false
+#   permission    optional; default is selyuxkit.kit.<id>
+#   access        text for the "Access:" line  description  first lore line
+#   items         "MATERIAL" or "MATERIAL:AMOUNT" (or serialized items from /kit create)
+kits:
+  "free-kit":
+    display-name: "FREE"
+    color: "&7"
+    icon: LIGHT_GRAY_SHULKER_BOX
+    slot: 10
+    cooldown: 432000
+    require-permission: false
+    access: "FREE"
+    description: "Starter supplies for every player."
+    items:
+      - "STONE_SWORD"
+      - "COOKED_BEEF:16"
+      - "IRON_PICKAXE"
+      - "BREAD:16"
+  "default+":
+    display-name: "DEFAULT+"
+    color: "&f"
+    icon: WHITE_SHULKER_BOX
+    slot: 11
+    cooldown: 345600
+    require-permission: true
+    access: "DEFAULT+"
+    description: "Better gear for DEFAULT+ members."
+    items:
+      - "IRON_SWORD"
+      - "IRON_PICKAXE"
+      - "COOKED_BEEF:32"
+      - "GOLDEN_APPLE:4"
+  "vote":
+    display-name: "VOTE"
+    color: "&3"
+    icon: CYAN_SHULKER_BOX
+    slot: 12
+    cooldown: 86400
+    require-permission: true
+    access: "VOTE"
+    description: "Thanks for voting for the server!"
+    items:
+      - "DIAMOND:8"
+      - "COOKED_BEEF:32"
+      - "EXPERIENCE_BOTTLE:16"
+  "donatur":
+    display-name: "DONATUR"
+    color: "&c"
+    icon: BLUE_SHULKER_BOX
+    slot: 13
+    cooldown: 201600
+    require-permission: true
+    access: "DONATUR"
+    description: "Exclusive items for DONATUR members."
+    items:
+      - "DIAMOND_SWORD"
+      - "DIAMOND_PICKAXE"
+      - "GOLDEN_APPLE:8"
+      - "EXPERIENCE_BOTTLE:32"
+  "donatur+":
+    display-name: "DONATUR+"
+    color: "&9"
+    icon: BLUE_SHULKER_BOX
+    slot: 14
+    cooldown: 172800
+    require-permission: true
+    access: "DONATUR+"
+    description: "Exclusive items for DONATUR+ members."
+    items:
+      - "NETHERITE_SWORD"
+      - "NETHERITE_PICKAXE"
+      - "GOLDEN_APPLE:16"
+      - "EXPERIENCE_BOTTLE:64"
+  "ultra-donatur":
+    display-name: "ULTRA-DONATUR"
+    color: "&d"
+    icon: MAGENTA_SHULKER_BOX
+    slot: 15
+    cooldown: 86400
+    require-permission: true
+    access: "ULTRA-DONATUR"
+    description: "Exclusive items for ULTRA-DONATUR members."
+    items:
+      - "NETHERITE_INGOT:8"
+      - "ENCHANTED_GOLDEN_APPLE:4"
+      - "TOTEM_OF_UNDYING:2"
+  "media":
+    display-name: "MEDIA"
+    color: "&d"
+    icon: MAGENTA_SHULKER_BOX
+    slot: 16
+    cooldown: 302400
+    require-permission: true
+    access: "MEDIA"
+    description: "Kit for our media partners."
+    items:
+      - "DIAMOND:16"
+      - "GOLDEN_APPLE:8"
+      - "ELYTRA"
+  "srmedia":
+    display-name: "SRMEDIA"
+    color: "&5"
+    icon: PURPLE_SHULKER_BOX
+    slot: 19
+    cooldown: 288000
+    require-permission: true
+    access: "SRMEDIA"
+    description: "Kit for our senior media partners."
+    items:
+      - "NETHERITE_INGOT:8"
+      - "GOLDEN_APPLE:16"
+      - "ELYTRA"
+      - "FIREWORK_ROCKET:64"
+  "selyux":
+    display-name: "SELYUX"
+    color: "&c"
+    icon: RED_SHULKER_BOX
+    slot: 20
+    cooldown: 302400
+    require-permission: true
+    access: "SELYUX"
+    description: "Kit for SELYUX members."
+    items:
+      - "NETHERITE_SWORD"
+      - "NETHERITE_PICKAXE"
+      - "TOTEM_OF_UNDYING:2"
+      - "GOLDEN_APPLE:16"
+  "selyux+":
+    display-name: "SELYUX+"
+    color: "&4"
+    icon: RED_SHULKER_BOX
+    slot: 21
+    cooldown: 288000
+    require-permission: true
+    access: "SELYUX+"
+    description: "Kit for SELYUX+ members."
+    items:
+      - "NETHERITE_INGOT:16"
+      - "ENCHANTED_GOLDEN_APPLE:8"
+      - "TOTEM_OF_UNDYING:4"
+      - "ELYTRA"
+  "investor":
+    display-name: "INVESTOR"
+    color: "&0"
+    icon: BLACK_SHULKER_BOX
+    slot: 22
+    cooldown: 43200
+    require-permission: true
+    access: "INVESTOR"
+    description: "Kit for server investors."
+    items:
+      - "NETHERITE_INGOT:32"
+      - "ENCHANTED_GOLDEN_APPLE:16"
+      - "TOTEM_OF_UNDYING:8"
+      - "ELYTRA"
+  "custom":
+    display-name: "CUSTOM"
+    color: "&5"
+    icon: PURPLE_SHULKER_BOX
+    slot: 23
+    cooldown: 216000
+    require-permission: true
+    access: "CUSTOM"
+    description: "Custom rank kit."
+    items:
+      - "DIAMOND:32"
+      - "GOLDEN_APPLE:16"
+  "overload":
+    display-name: "OVERLOAD"
+    color: "&e"
+    icon: YELLOW_SHULKER_BOX
+    slot: 24
+    cooldown: 259200
+    require-permission: true
+    access: "OVERLOAD"
+    description: "Kit for OVERLOAD members."
+    items:
+      - "NETHERITE_INGOT:24"
+      - "ENCHANTED_GOLDEN_APPLE:12"
+      - "TOTEM_OF_UNDYING:6"

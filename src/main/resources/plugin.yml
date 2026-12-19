@@ -1,0 +1,21 @@
+name: SelyuxKit
+version: ${project.version}
+main: com.selyux.kit.SelyuxKit
+api-version: '1.21'
+author: SelyuxSmp
+description: Kit system for SelyuxSmp
+commands:
+  kit:
+    description: Open the kit menu and manage kits
+    aliases: [kits, selyuxkit]
+    usage: /kit [claim|preview|give|reset|create|delete|list|reload]
+permissions:
+  selyuxkit.use:
+    description: Use /kit, claim and preview kits you have access to
+    default: true
+  selyuxkit.admin:
+    description: Manage kits (give, reset, create, delete, reload)
+    default: op
+  selyuxkit.kit.*:
+    description: Access to every kit
+    default: op

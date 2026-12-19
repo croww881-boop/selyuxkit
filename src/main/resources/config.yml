@@ -1,0 +1,69 @@
+# SelyuxKit - config.yml
+# Colors: &c legacy codes and &#RRGGBB hex both work.
+prefix: "&8[&cSelyuxKit&8] "
+
+menu:
+  title: "&8SelyuxKits"
+  rows: 4
+  preview-title: "&8Preview: %kit%"
+  item-name: "%color%&l%kit% &f&lKit"
+  # Placeholders: %kit% %color% %description% %cooldown% %access% %time%
+  lore:
+    available:
+      - "&7%description%"
+      - ""
+      - "&fClick here to claim"
+      - "&fthe %color%%kit% &fkit"
+      - ""
+      - "&e⏱ &fCooldown: &6%cooldown%"
+      - "&e⚓ &fAccess: %color%%access%"
+      - ""
+      - "&e➤ &e&l&nCLICK &fTo Claim"
+      - "&8Right-click to preview"
+    no-permission:
+      - "&7%description%"
+      - ""
+      - "&e⏱ &fCooldown: &6%cooldown%"
+      - "&e⚓ &fAccess: %color%%access%"
+      - ""
+      - "&c✖ &cYou do not have access to this kit."
+      - "&8Right-click to preview"
+    on-cooldown:
+      - "&7%description%"
+      - ""
+      - "&e⏱ &fCooldown: &6%cooldown%"
+      - "&e⚓ &fAccess: %color%%access%"
+      - ""
+      - "&c⏱ &cYou can claim again in &7%time%"
+      - "&8Right-click to preview"
+
+# If the inventory is full: true = drop the leftovers on the ground,
+# false = refuse to give the kit until the player has space.
+drop-if-full: false
+
+sounds:
+  # Sound keys (namespaced). Leave empty to disable.
+  claim: "entity.player.levelup"
+  error: "block.note_block.bass"
+  click: "ui.button.click"
+
+messages:
+  no-permission: "&cYou don't have permission for that."
+  kit-no-access: "&cYou don't have access to the &f%kit% &ckit."
+  kit-not-found: "&cThe kit &f%kit% &cdoesn't exist."
+  cooldown: "&cYou need to wait &f%time% &cto claim &f%kit% &cagain."
+  no-space: "&cYou don't have enough space in your inventory."
+  claimed: "&aYou claimed the &f%kit% &akit!"
+  given: "&aGave the &f%kit% &akit to &f%player%&a."
+  received: "&aYou received the &f%kit% &akit."
+  reset-done: "&aReset &f%kit% &acooldown for &f%player%&a."
+  player-offline: "&cPlayer &f%player% &cis not online."
+  only-player: "&cOnly players can use this command."
+  created: "&aKit &f%kit% &asaved with &f%amount% &aitem stacks from your inventory."
+  deleted: "&aKit &f%kit% &adeleted."
+  invalid-id: "&cKit id may only contain a-z, 0-9, - _ and +."
+  empty-inventory: "&cYour inventory is empty, nothing to save."
+  reloaded: "&aSelyuxKit reloaded."
+  list: "&7Kits: &f%kits%"
+  no-kits: "&cThere are no kits configured."
+  usage: "&cUsage: &f%usage%"
